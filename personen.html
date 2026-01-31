@@ -1,0 +1,56 @@
+
+<!-- personen.html -->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🍺 Bier Liste</h1>
+
+<select id="person">
+    <option>Peter</option>
+    <option>Christian</option>
+    <option>Kevin</option>
+    <option>Niklas</option>
+    <option>Sebastian</option>
+    <option>Moritz</option>
+    <option>Daniel</option>
+    <option>Martin</option>
+    <option>Florian</option>
+    <option>David</option>
+    <option>Fabian</option>
+    <option>Frank</option>
+    <option>Matthias</option>
+    <option>Johannes</option>
+    <option>Simon</option>
+    <option>Steffen</option>
+    <option>Stefan</option>
+  </select>
+
+  <input type="text" id="beschreibung" placeholder="Beschreibung">
+
+  <select id="wert">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+  </select>
+
+  <button onclick="addPerson()">➕ Eintrag</button>
+
+  <div id="ergebnis"></div>
+
+  <nav class="bottom-nav">
+    <a href="index.html">🏠</a>
+    <a href="termine.html">📅</a>
+    <a href="personen.html">🍺</a>
+  </nav>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+

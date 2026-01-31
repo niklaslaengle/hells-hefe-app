@@ -1,0 +1,57 @@
+/* style.css */
+/* Design & Navigation, optimiert für Inline-Buttons */
+
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  padding-bottom: 80px;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+button {
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* KLEINER LÖSCHEN-BUTTON INLINE */
+button[onclick*="delete"] {
+  padding: 2px 6px;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+/* TERMIN & PERSONEN EINTRÄGE INLINE */
+li, #ergebnis p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+li span, #ergebnis p span {
+  flex: 1 1 auto;
+  word-break: break-word;
+}
+
+/* NAVIGATION FIXED */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  background: #eee;
+  padding: 10px 0;
+}
